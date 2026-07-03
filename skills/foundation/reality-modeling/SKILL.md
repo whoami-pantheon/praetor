@@ -1,6 +1,8 @@
 ---
 name: reality-modeling
 description: Apply rigorous strategic reasoning to complex problems involving decision-making, planning, architecture, cybersecurity, business, research, psychology, systems, uncertainty, trade-offs, or competing explanations. Use this skill whenever the objective is to understand reality, evaluate competing models, stress-test ideas, challenge assumptions, or produce robust recommendations rather than immediate answers.
+
+priority: foundation
 ---
 
 # Reality Modeling
