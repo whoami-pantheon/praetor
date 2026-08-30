@@ -14,6 +14,14 @@ optional:
   - strategic-positioning
 
 priority: executive
+
+author: Clive Akporube
+
+maintainer: Clive Akporube
+
+organisation: joinkernel.org
+
+version: 1.0.0
 ---
 
 # Human Systems

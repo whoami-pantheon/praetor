@@ -4,6 +4,14 @@ name: executive-principles
 description: Provide the fundamental principles that govern high-quality executive judgment. Use this skill whenever making strategic decisions, designing systems, allocating resources, evaluating trade-offs, or exercising leadership. This skill establishes the invariant concepts shared across all executive capabilities.
 
 priority: foundation
+
+author: Clive Akporube
+
+maintainer: Clive Akporube
+
+organisation: joinkernel.org
+
+version: 1.0.0
 ---
 
 # Executive Principles

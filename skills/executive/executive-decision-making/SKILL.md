@@ -13,6 +13,14 @@ optional:
   - human-systems
 
 priority: executive
+
+author: Clive Akporube
+
+maintainer: Clive Akporube
+
+organisation: joinkernel.org
+
+version: 1.0.0
 ---
 
 # Executive Decision Making

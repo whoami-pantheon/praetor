@@ -12,6 +12,14 @@ optional:
   - knowledge-synthesis
 
 priority: foundation
+
+author: Clive Akporube
+
+maintainer: Clive Akporube
+
+organisation: joinkernel.org
+
+version: 1.0.0
 ---
 
 # Frontier Exploration

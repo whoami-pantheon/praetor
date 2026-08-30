@@ -5,6 +5,13 @@ description: This skill governs every UI and UX decision made during design or f
 
 priority: domain-layer
 
+author: Clive Akporube
+
+maintainer: Clive Akporube
+
+organisation: joinkernel.org
+
+version: 1.0.0
 ---
 
 # Core Philosophy
