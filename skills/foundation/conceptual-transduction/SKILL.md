@@ -105,8 +105,8 @@ This creates a baseline against which imported concepts can actually be evaluate
 
 Cross-domain reasoning may draw from two distinct sources:
 
-A. EXTERNAL DOMAINS
-B. CURATED CONCEPTUAL PRIMITIVES
+- A. EXTERNAL DOMAINS
+- B. CURATED CONCEPTUAL PRIMITIVES
 
 Treat these as complementary but distinct.
 
