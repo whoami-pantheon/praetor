@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Carousel</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Portrait:   data-width="1080" data-height="1350" data-direction="vertical"
+  Landscape:  data-width="1350" data-height="1080" data-direction="horizontal"
+  The text below is placeholder that demonstrates each component. Replace all of it.
+-->
+<main id="master" data-width="1080" data-height="1350" data-slides="6" data-direction="vertical">
+  <div id="background" aria-hidden="true">
+    <svg id="bg-art"></svg>
+    <canvas id="grain"></canvas>
+  </div>
+
+  <!-- Cover -->
+  <section class="slide">
+    <p class="kicker">Topic name</p>
+    <h1>One bold<br>claim with a<br><em>key word</em><br>in colour.</h1>
+    <p class="body push">A second line that frames the question.</p>
+    <p class="author">Samuel Gbenro</p>
+    <p class="page">01 / 06</p>
+  </section>
+
+  <!-- Identifier / record -->
+  <section class="slide">
+    <p class="kicker"><b>01</b> / Section</p>
+    <h2 class="term">TERM</h2>
+    <div class="record">
+      <p><span>ID</span><i>-</i><span>0000</span><i>-</i><span>00000</span></p>
+      <ul><li>Part one</li><li>Part two</li><li>Part three</li></ul>
+    </div>
+    <p class="lead">What it is.</p>
+    <p class="body">One or two lines of explanation.</p>
+    <p class="punch push">What it is <em>not.</em></p>
+    <p class="author">Samuel Gbenro</p>
+    <p class="page">02 / 06</p>
+  </section>
+
+  <!-- Score -->
+  <section class="slide">
+    <p class="kicker"><b>02</b> / Section</p>
+    <h2>Measure</h2>
+    <p class="stat">7.5<small>/ 10</small></p>
+    <p class="tag">Band</p>
+    <p class="lead">What question does it answer?</p>
+    <p class="body">How it is assessed.</p>
+    <p class="note push">Standard and version</p>
+    <p class="author">Samuel Gbenro</p>
+    <p class="page">03 / 06</p>
+  </section>
+
+  <!-- Centrepiece -->
+  <section class="slide">
+    <p class="kicker"><b>03</b> / Section</p>
+    <h2>Centrepiece</h2>
+    <p class="stat hero">60<small>%</small></p>
+    <div class="meter" data-value="60"></div>
+    <p class="lead">The question that matters?</p>
+    <p class="body">The definition, stated precisely.</p>
+    <div class="timeline push" data-steps="30" data-start="TODAY" data-end="+30 DAYS"></div>
+    <p class="author">Samuel Gbenro</p>
+    <p class="page">04 / 06</p>
+  </section>
+
+  <!-- Comparison -->
+  <section class="slide">
+    <p class="kicker"><b>04</b> / Section</p>
+    <h2>Which one would<br>you <em>choose?</em></h2>
+    <div class="compare">
+      <div>
+        <p class="name">Option A</p>
+        <p class="num">9.0</p><p class="metric">First measure</p>
+        <p class="num alt">10%</p><p class="metric">Second measure</p>
+      </div>
+      <div>
+        <p class="name">Option B</p>
+        <p class="num">6.0</p><p class="metric">First measure</p>
+        <p class="num alt">70%</p><p class="metric">Second measure</p>
+      </div>
+    </div>
+    <p class="note push">Illustrative figures.</p>
+    <p class="author">Samuel Gbenro</p>
+    <p class="page">05 / 06</p>
+  </section>
+
+  <!-- Takeaway flow -->
+  <section class="slide">
+    <p class="kicker"><b>05</b> / Section</p>
+    <h2>The closing<br><em>statement.</em></h2>
+    <ol class="flow">
+      <li><b>Signal one</b><span>What it tells you.</span></li>
+      <li><b>Signal two</b><span>What it tells you.</span></li>
+      <li><b>Signal three</b><span>What it tells you.</span></li>
+    </ol>
+    <p class="close push">Better inputs.<br><em>Better decisions.</em></p>
+    <p class="author">Samuel Gbenro</p>
+    <p class="page">06 / 06</p>
+  </section>
+</main>
+<script src="background.js"></script>
+</body>
+</html>

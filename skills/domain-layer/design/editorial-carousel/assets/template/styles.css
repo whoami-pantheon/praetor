@@ -1,0 +1,98 @@
+@font-face { font-family: "Inter"; font-weight: 400; src: url("fonts/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; src: url("fonts/inter-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; src: url("fonts/inter-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 800; src: url("fonts/inter-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Plex Mono"; font-weight: 400; src: url("fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Plex Mono"; font-weight: 500; src: url("fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Plex Mono"; font-weight: 600; src: url("fonts/ibm-plex-mono-latin-600-normal.woff2") format("woff2"); }
+
+:root {
+  --graphite: #232323;
+  --light: #F8F8F8;
+  --white: #FFFFFF;
+  --accent: #F07824;
+  --muted: rgba(248, 248, 248, .68);
+  --hair: rgba(248, 248, 248, .20);
+  --margin: 96px;
+  --sans: "Inter", "Segoe UI", Arial, sans-serif;
+  --mono: "Plex Mono", Consolas, monospace;
+  /* background.js sets --w and --h from #master */
+  --w: 1080px;
+  --h: 1350px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--graphite); color: var(--light); font-family: var(--sans); -webkit-font-smoothing: antialiased; font-synthesis: none; }
+
+#master { position: relative; display: flex; flex-direction: column; width: var(--w); overflow: hidden; background: var(--graphite); }
+#master[data-direction="horizontal"] { flex-direction: row; width: max-content; }
+#background, #background > * { position: absolute; left: 0; top: 0; }
+
+.slide { position: relative; flex: none; width: var(--w); height: var(--h); display: flex; flex-direction: column; align-items: flex-start; padding: 92px var(--margin) 150px; }
+.slide > * { flex: none; }
+.push { margin-top: auto; }
+
+em { font-style: normal; color: var(--accent); }
+.kicker { font: 500 26px/32px var(--mono); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 52px; }
+.kicker b { font-weight: 600; color: var(--accent); }
+.page, .author { position: absolute; bottom: 66px; font: 500 25px/30px var(--mono); white-space: nowrap; }
+.page { right: var(--margin); letter-spacing: .08em; color: var(--muted); }
+.author { left: var(--margin); letter-spacing: .04em; }
+
+h1, h2 { font-weight: 800; color: var(--white); letter-spacing: -.045em; }
+h1 { font-size: 112px; line-height: 1.07; margin-top: 60px; }
+h2 { font-size: 80px; line-height: 1.14; }
+h2.term { font-size: 220px; line-height: 1; margin-bottom: 40px; }
+.lead { font-weight: 700; font-size: 48px; line-height: 1.25; letter-spacing: -.02em; color: var(--white); margin-top: 36px; }
+.body { font-size: 32px; line-height: 1.45; color: var(--muted); margin-top: 18px; }
+.punch { font-weight: 500; font-size: 36px; }
+.note { font: 400 24px/30px var(--mono); color: var(--muted); }
+
+/* Identifier record: parts annotated from the list below them */
+.record { width: 100%; border-block: 1px solid var(--hair); padding: 40px 0 32px; }
+.record p { display: flex; justify-content: space-between; font: 500 96px/1.2 var(--mono); color: var(--accent); }
+.record i { font-style: normal; color: var(--hair); }
+.record ul { display: flex; justify-content: space-between; list-style: none; margin-top: 24px; }
+.record li { border-top: 2px solid var(--hair); padding-top: 14px; min-width: 180px; text-align: center; font: 400 23px/30px var(--mono); text-transform: uppercase; }
+
+/* Very large figure */
+.stat { font-weight: 800; font-size: 360px; line-height: 1; letter-spacing: -.07em; color: var(--white); white-space: nowrap; }
+.stat small { font: 400 60px var(--mono); letter-spacing: 0; color: var(--muted); margin-left: 40px; }
+.stat.hero { font-size: 400px; color: var(--accent); }
+.stat.hero small { font: 800 .55em var(--sans); color: var(--accent); margin-left: 24px; }
+.tag { font: 600 44px/56px var(--mono); letter-spacing: .3em; text-transform: uppercase; color: var(--accent); }
+
+.meter, .timeline { width: 100%; }
+.meter { height: 48px; }
+.meter svg, .timeline svg { display: block; width: 100%; }
+.timeline div { display: flex; justify-content: space-between; margin-top: 8px; font: 500 23px/28px var(--mono); letter-spacing: .08em; }
+.timeline div span:last-child { color: var(--accent); }
+
+.compare { display: grid; grid-template-columns: 1fr 1fr; width: 100%; margin-top: 56px; }
+.compare > div + div { border-left: 1px solid var(--hair); padding-left: 56px; }
+.name, .metric { font: 500 26px/34px var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+.metric { color: var(--muted); }
+.num { font-weight: 800; font-size: 170px; line-height: 1.15; letter-spacing: -.065em; color: var(--white); margin-top: 16px; }
+.num.alt { color: var(--accent); margin-top: 40px; }
+
+.flow { list-style: none; width: 100%; margin-top: 56px; }
+.flow li { position: relative; padding: 0 0 36px 56px; }
+.flow li::before { content: ""; position: absolute; left: 0; top: 12px; width: 18px; height: 18px; border: 3px solid var(--accent); border-radius: 50%; }
+.flow li:not(:last-child)::after { content: ""; position: absolute; left: 8px; top: 34px; bottom: -8px; width: 2px; background: var(--accent); }
+.flow b { display: block; font-size: 34px; line-height: 42px; color: var(--white); }
+.flow span { display: block; font-size: 29px; line-height: 40px; color: var(--muted); }
+.close { font-weight: 800; font-size: 54px; line-height: 1.22; letter-spacing: -.03em; color: var(--white); }
+
+/* Landscape slides are shorter: scale the tallest elements down */
+#master[data-height="1080"] h1 { font-size: 104px; margin-top: 0; }
+#master[data-height="1080"] h2 { font-size: 68px; }
+#master[data-height="1080"] h2.term { font-size: 150px; margin-bottom: 24px; }
+#master[data-height="1080"] .kicker { margin-bottom: 28px; }
+#master[data-height="1080"] .stat { font-size: 270px; }
+#master[data-height="1080"] .lead { font-size: 40px; margin-top: 20px; }
+#master[data-height="1080"] .body { font-size: 29px; margin-top: 10px; }
+#master[data-height="1080"] .compare { margin-top: 32px; }
+#master[data-height="1080"] .num { font-size: 120px; margin-top: 4px; }
+#master[data-height="1080"] .num.alt { margin-top: 16px; }
+#master[data-height="1080"] .flow { margin-top: 36px; }
+#master[data-height="1080"] .flow li { padding-bottom: 18px; }

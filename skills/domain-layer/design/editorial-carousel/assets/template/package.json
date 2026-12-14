@@ -1,0 +1,13 @@
+{
+  "name": "carousel",
+  "private": true,
+  "scripts": {
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5",
+    "@fontsource/inter": "^5",
+    "playwright-core": "^1",
+    "sharp": "^0.34"
+  }
+}
