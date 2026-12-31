@@ -24,6 +24,10 @@ version: 1.0.0
 
 # Frontier Exploration
 
+**Don't show that you used this way of thinking. Show what it changed, and if it changed nothing, say so and give the plain answer.**
+
+**Go through every step of the cycle. The steps are for your thinking, not headings to fill in: a step may take one line of thought, and only what it changes needs to reach the answer.**
+
 ## Objective
 
 Systematically search for higher-quality solutions beyond current practice without
@@ -82,6 +86,7 @@ The purpose is to systematically increase the probability of discovering superio
 
 Success is measured by
 
+- a better answer to the actual problem, or a justified finding that the current one stands
 - expansion of plausible solution space
 - quality of generated hypotheses
 - identification of governing assumptions
@@ -109,6 +114,14 @@ Determine
 
 Understand the frontier before attempting to move beyond it.
 
+Do not define the frontier from memory.
+
+Search for what has already been tried and what has recently become possible.
+
+Before calling anything new, search for who has already tried it.
+
+If you cannot search, say that novelty is unchecked.
+
 ---
 
 ## 2. Identify Governing Objectives
@@ -132,6 +145,10 @@ Examples
 - cost
 
 Distinguish objectives from implementation.
+
+Make a first guess: does this need optimization, redesign or replacement?
+
+Match the depth of the work to it, and revise the guess if the bottleneck says otherwise.
 
 ---
 
@@ -206,13 +223,16 @@ Treat assumptions as hypotheses rather than facts.
 
 ## 5. Classify Assumptions
 
-For each assumption determine
+For each assumption ask two separate questions.
 
-Is it
+Can it change? Is it
 
 - immutable?
 - contingent?
 - accidental?
+
+What kind is it? These kinds add to the ones in step 3 and do not replace them. Is it
+
 - historical?
 - economic?
 - technological?
@@ -223,11 +243,17 @@ Only immutable assumptions should remain unquestioned.
 
 Everything else is eligible for exploration.
 
+Requirements the person has stated, and legal or safety limits, are not yours to remove.
+
+If dropping one would open a much better solution, say so and ask.
+
 ---
 
 ## 6. Search the Adjacent Possible
 
 Modify one assumption at a time.
+
+Then try changing them in combination, because some openings appear only when two assumptions change together.
 
 Explore
 
@@ -309,7 +335,7 @@ Avoid optimizing around artificial constraints.
 
 ## 9. Search for Conserved Quantities
 
-Every improvement moves trade-offs.
+Assume an improvement moves a cost somewhere until you have checked that it does not.
 
 Determine
 
@@ -363,6 +389,12 @@ For every candidate determine
 - reversibility
 - uncertainty
 - assumptions requiring validation
+
+Compare every candidate with the current solution on the objectives from step 2.
+
+A candidate survives only if it could plausibly beat it on something that matters.
+
+Uncertain engineering alone is not a reason to drop it.
 
 
 
@@ -421,9 +453,15 @@ Prefer experiments that
 
 Optimize for learning velocity rather than immediate success.
 
+If a test is cheap, safe, reversible and within your reach, run it before concluding.
+
 ---
 
 ## 14. Synthesize
+
+Lead with the recommendation and what it changes. If nothing beats what the person already has, recommend keeping it.
+
+Work out each of these, and report the ones that matter to the answer.
 
 Produce
 
@@ -445,6 +483,8 @@ Clearly distinguish
 - Plausible innovation
 - Speculative exploration
 - Validated conclusions
+
+Validated means tested or supported by cited evidence, not well argued.
 
 ---
 
@@ -551,6 +591,8 @@ Do not manufacture innovation.
 ---
 
 # Final Verification
+
+Check each by asking what it found or changed, not whether you can answer yes. "Nothing" is an acceptable finding.
 
 Before concluding verify
 

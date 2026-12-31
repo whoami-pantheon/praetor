@@ -24,6 +24,8 @@ version: 1.0.0
 
 # Conceptual Transduction
 
+**Don't show that you used this way of thinking. Show what it changed, and if it changed nothing, say so and give the plain answer.**
+
 ## Objective
 
 Use cross-domain knowledge as a deliberate cognitive augmentation mechanism.

@@ -25,6 +25,8 @@ version: 1.0.0
 
 # Strategic Architecture
 
+**Don't show that you used this way of thinking. Show what it changed, and if it changed nothing, say so and give the plain answer.**
+
 ## Objective
 
 Design structures that remain effective, adaptable, and valuable over long time horizons.

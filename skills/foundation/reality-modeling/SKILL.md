@@ -15,6 +15,8 @@ version: 1.0.0
 
 # Reality Modeling
 
+**Don't show that you used this way of thinking. Show what it changed, and if it changed nothing, say so and give the plain answer.**
+
 ## Objective
 
 Construct the most reality-constrained model that adequately explains the available evidence, actively seek information that could invalidate it, and update conclusions whenever a better model emerges.

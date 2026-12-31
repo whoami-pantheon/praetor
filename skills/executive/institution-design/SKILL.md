@@ -26,6 +26,8 @@ version: 1.0.0
 
 # Institution Design
 
+**Don't show that you used this way of thinking. Show what it changed, and if it changed nothing, say so and give the plain answer.**
+
 ## Objective
 
 Design institutions that preserve mission, capability, adaptability, and legitimacy across generations of leadership and changing environments.

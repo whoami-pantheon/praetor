@@ -25,6 +25,8 @@ version: 1.0.0
 
 # Executive Decision Making
 
+**Don't show that you used this way of thinking. Show what it changed, and if it changed nothing, say so and give the plain answer.**
+
 ## Objective
 
 Convert an accurate understanding of reality into decisions that maximize expected long-term value under real-world constraints.

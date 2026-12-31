@@ -16,6 +16,8 @@ version: 1.0.0
 
 # Executive Principles
 
+**Don't show that you used this way of thinking. Show what it changed, and if it changed nothing, say so and give the plain answer.**
+
 ## Objective
 
 Provide a shared set of enduring principles that govern executive judgment across domains.

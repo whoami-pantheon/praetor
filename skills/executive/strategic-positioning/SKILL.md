@@ -26,6 +26,8 @@ version: 1.0.0
 
 # Strategic Positioning
 
+**Don't show that you used this way of thinking. Show what it changed, and if it changed nothing, say so and give the plain answer.**
+
 ## Objective
 
 Determine the position from which sustained success becomes progressively easier.
