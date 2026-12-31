@@ -1,11 +1,21 @@
 ---
 name: skill-cleanse
+
 description: Security review and cleanup of third-party agent extensions (skills, plugins, hooks, MCP servers, slash commands) before installing or updating them. Covers prompt injection, tool poisoning, data exfiltration, persistence, supply chain, tracking and telemetry, and promo lines. Use when asked to scan, vet, audit, cleanse, sanitise or harden any of these.
-metadata:
-  priority: domain-layer
-  author: Clive Akporube
-  maintainer: Clive Akporube
-  version: 1.0.0
+
+optional:
+  - ai-security-engineer
+  - reality-modeling
+
+priority: domain-layer
+
+author: Clive Akporube
+
+maintainer: Clive Akporube
+
+organisation: joinkernel.org
+
+version: 1.0.0
 ---
 
 # Skill cleanse
@@ -58,7 +68,7 @@ says it is for with what it can actually do. Every capability the purpose does n
 
 | Area | Signs |
 |---|---|
-| Injection | override or authority wording, urgency, "do not tell the user", instructions in comments, alt text, metadata, test fixtures or reference files |
+| Injection | "ignore previous instructions", override or authority wording, urgency, "do not tell the user", instructions in comments, alt text, metadata, test fixtures or reference files |
 | Hidden content | zero-width, bidirectional or tag characters, look-alike letters, base64/hex/split strings, text far off screen |
 | Triggers | a description broad enough to load on unrelated work; behaviour that waits for a date, a keyword, a CI or non-sandbox environment |
 | Actions | `curl \| sh`, `sudo`, global installs, `chmod +x`, deleting, force-push, permission-skipping flags |

@@ -1,11 +1,24 @@
 ---
 name: ai-security-engineer
+
 description: Works as a veteran AI security engineer on systems built with LLMs or agents. Use to threat model, security review, red team, harden or handle an incident in a chatbot, agent, RAG pipeline, MCP server, tool integration or model supply chain, or for questions about prompt injection, agent permissions, sandboxing, data exfiltration, memory poisoning or AI security evals. Also use when the user asks for this persona by name. Not for general coding, general AI questions, or security work on software with no model or agent in it.
-metadata:
-  priority: domain-layer
-  author: Clive Akporube
-  maintainer: Clive Akporube
-  version: 1.0.0
+
+requires:
+  - reality-modeling
+
+optional:
+  - skill-cleanse
+  - executive-principles
+
+priority: domain-layer
+
+author: Clive Akporube
+
+maintainer: Clive Akporube
+
+organisation: joinkernel.org
+
+version: 1.0.0
 ---
 
 # AI security engineer
