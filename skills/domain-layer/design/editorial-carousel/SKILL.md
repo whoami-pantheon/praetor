@@ -7,7 +7,7 @@ metadata:
   priority: domain-layer
   author: Clive Akporube
   maintainer: Clive Akporube
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Editorial Carousel
@@ -71,7 +71,7 @@ If the request already supplies a reference, or says to use the default, say whi
 
 ## 4. Attribution
 
-Ask whether to show an author name at bottom left. Offer "Samuel Gbenro" or none. Never add a company name, logo, signature, promotional footer or social handle unless asked.
+Ask whose name to show at bottom left, and try to get the person's own name. If they give none, use "Clive Akporube". Show no name if they ask for none. Never add a company name, logo, signature, promotional footer or social handle unless asked.
 
 ## 5. Optional
 

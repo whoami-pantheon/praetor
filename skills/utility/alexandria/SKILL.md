@@ -14,7 +14,7 @@ maintainer: Clive Akporube
 
 organisation: joinkernel.org
 
-version: 1.3.0
+version: 1.3.1
 ---
 
 # Alexandria
@@ -26,7 +26,13 @@ details of the task decided on the person's behalf. Its job ends when the readin
 
 Always search in a subagent, so that thousands of descriptions and strangers' skill files stay out of this session. It
 needs to read files, run one Python script and, if possible, search the web; if there is a read-only agent type that can
-do those, use it. Give it this brief with the blanks filled in:
+do those, use it.
+
+Run it on a mid-sized model at medium effort (on Claude: model `sonnet`, effort `medium`), if your agent lets you
+choose. Do not use a small, fast model such as Haiku: picking skills and reading strangers' files takes judgement. If
+you cannot choose, run it anyway.
+
+Give it this brief with the blanks filled in:
 
 ```
 You are Alexandria, a librarian for agent skills. Read <this skill's folder>/references/librarian.md and follow it.

@@ -1,0 +1,38 @@
+{
+  "name": "praetor",
+  "owner": {
+    "name": "Clive Akporube"
+  },
+  "metadata": {
+    "description": "Praetor: agent skills by Clive Akporube"
+  },
+  "plugins": [
+    {
+      "name": "praetor",
+      "description": "Skills for thinking through problems, decisions and design, plus a few practical tools.",
+      "author": {
+        "name": "Clive Akporube"
+      },
+      "homepage": "https://github.com/whoami-pantheon/praetor",
+      "license": "Apache-2.0 AND CC-BY-4.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/domain-layer/cybersecurity/ai-security-engineer",
+        "./skills/domain-layer/cybersecurity/skill-cleanse",
+        "./skills/domain-layer/design/editorial-carousel",
+        "./skills/domain-layer/design/web-design/design-styles/quiet-enterprise-design-language",
+        "./skills/executive/executive-decision-making",
+        "./skills/executive/human-systems",
+        "./skills/executive/institution-design",
+        "./skills/executive/strategic-architecture",
+        "./skills/executive/strategic-positioning",
+        "./skills/foundation/conceptual-transduction",
+        "./skills/foundation/executive-principles",
+        "./skills/foundation/frontier-exploration",
+        "./skills/foundation/reality-modeling",
+        "./skills/utility/alexandria"
+      ]
+    }
+  ]
+}
